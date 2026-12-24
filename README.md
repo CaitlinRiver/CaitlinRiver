@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello, I'm CaitlinRiver 🌿
 
-<!--
-**CaitlinRiver/CaitlinRiver** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Writing software, learning in public. Cloud engineer.
 
-Here are some ideas to get you started:
+- Learning Serbian
+- Into sketching
+- Happiest with a coffee and a blank page
+- JavaScript
+- Go & Docker
+- TypeScript & React
+- Java
+- TypeScript, React & Node.js
+- 💬 Ask me about self-hosting
+- 🗣️ Conversational Finnish
+- 🔨 Building a data pipeline
+- 🧪 Exploring automation
+- 📚 Learning OCaml and Scala
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_That's all for now — have a great day._
